@@ -1,7 +1,7 @@
 /**
- * @name Casa de Carel - Neon V4 Ultra
- * @description Neon banner, chat artwork, animated accents and blue channel names for Casa de Carel only.
- * @version 4.1.0
+ * @name Casa de Carel - Neon V4 Ultra Optimized
+ * @description Neon banner, chat artwork, low-motion neon accents and blue channel names for Casa de Carel only.
+ * @version 4.2.0
  * @author Casa de Carel
  */
 /* CASA DE CAREL | QuickCSS | samo Casa de Carel - aktivni server iz naslovne trake */
@@ -17,11 +17,7 @@ body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/156096
     align-items: flex-start !important;
     border-radius: 8px 8px 3px 3px;
     text-shadow: 0 1px 4px #000, 0 0 8px #000;
-    animation: casa-neon 4s ease-in-out infinite alternate;
-}
-@keyframes casa-neon {
-    from { box-shadow: inset 0 0 0 1px #a855f7, inset 0 0 8px #a855f788; }
-    to { box-shadow: inset 0 0 0 1px #38d9ff, inset 0 0 12px #38d9ff99; }
+    box-shadow: inset 0 0 0 1px #a855f7, inset 0 0 6px #a855f788;
 }
 @media (prefers-reduced-motion: reduce) {
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] [class*="header_"] { animation: none; box-shadow: inset 0 0 0 1px #a855f7; }
@@ -45,7 +41,7 @@ body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/156096
 
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] :is([class*="wrapper_"], [class*="-wrapper"]) :is([class*="link_"], [class*="-link"]) {
     border-radius: 7px;
-    transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease;
+    transition: background-color .15s ease;
 }
 
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] :is([class*="typeVoice_"], [class*="-typeVoice"], [class*="typeStageVoice_"], [class*="-typeStageVoice"]) :is([class*="link_"], [class*="-link"]) :is([class*="name_"], [class*="-name"]) {
@@ -60,7 +56,7 @@ body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/156096
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] :is([class*="wrapper_"], [class*="-wrapper"]):hover :is([class*="link_"], [class*="-link"]) {
     background: linear-gradient(100deg, #a855f72b, #38d9ff18) !important;
     box-shadow: inset 2px 0 #b77aff, inset 0 0 0 1px #a855f738;
-    transform: translateX(2px);
+
 }
 
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] :is([class*="wrapper_"], [class*="-wrapper"]):hover :is([class*="link_"], [class*="-link"]) :is([class*="name_"], [class*="-name"]) {
@@ -93,7 +89,7 @@ body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/156096
 /* ===== CASA DE CAREL | NEON V3 PREMIUM | local only ===== */
 /* All visual rules are scoped to the active server. No external assets. */
 
-/* Soft animated mist, confined to the banner. */
+/* Static mist, confined to the banner. */
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] [class*="header_"] {
     position: relative;
     isolation: isolate;
@@ -109,13 +105,9 @@ body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/156096
                 radial-gradient(ellipse at 86% 60%, #5ce4ff45, transparent 52%),
                 linear-gradient(115deg, transparent 27%, #d8e9ff18 45%, transparent 63%);
     background-size: 160% 125%, 145% 120%, 210% 100%;
-    mix-blend-mode: screen;
+    
     opacity: .5;
-    animation: casa-v3-mist 9s ease-in-out infinite alternate;
-}
-@keyframes casa-v3-mist {
-    from { background-position: 0% 100%, 100% 20%, 100% 50%; opacity: .26; }
-    to { background-position: 100% 55%, 0% 80%, 0% 50%; opacity: .72; }
+    
 }
 /* Faint artwork under messages, darkened to preserve contrast. */
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="chatContent_"] [class*="messagesWrapper_"] {
@@ -134,34 +126,26 @@ body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/156096
 /* Chat avatars and member list avatars; speaking indicators remain intact. */
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="chatContent_"] img[class*="avatar_"] {
     border-radius: 50%;
-    box-shadow: 0 0 0 1px #bd8aff, 0 0 7px #9f58ff66;
-    transition: box-shadow .25s ease;
+    box-shadow: 0 0 0 1px #bd8aff, 0 0 4px #9f58ff66;
+   
 }
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="chatContent_"] img[class*="avatar_"]:hover {
-    box-shadow: 0 0 0 1px #75e9ff, 0 0 11px #38d9ff99;
+    box-shadow: 0 0 0 1px #75e9ff, 0 0 5px #38d9ff99;
 }
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="members_"] [class*="member_"] [class*="avatar_"] img {
     border-radius: 50%;
-    box-shadow: 0 0 0 1px #b779ff, 0 0 7px #38d9ff77;
+    box-shadow: 0 0 0 1px #b779ff, 0 0 4px #38d9ff77;
 }
-/* Only a voice channel marked connected by Discord pulses. */
+/* Static highlight for connected voice channels. */
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] :is([class*="modeConnected_"], [class*="-modeConnected"]) :is([class*="link_"], [class*="-link"]),
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] :is([class*="link_"], [class*="-link"]):is([class*="modeConnected_"], [class*="-modeConnected"]) {
     background: linear-gradient(100deg, #a855f739, #38d9ff24) !important;
-    animation: casa-v3-voice 3s ease-in-out infinite alternate;
-}
-@keyframes casa-v3-voice {
-    from { box-shadow: inset 2px 0 #b779ff, inset 0 0 0 1px #a855f780; }
-    to { box-shadow: inset 2px 0 #75e9ff, inset 0 0 0 1px #38d9ffbb, inset 0 0 12px #38d9ff33; }
+    box-shadow: inset 2px 0 #75e9ff, inset 0 0 0 1px #38d9ff88;
 }
 /* The title-bar icon is the same verified active-server marker as V2. */
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"],
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [data-list-item-id="guildsnav___1560964080108445849"] :is(img, [class*="icon_"]) {
-    animation: casa-v3-icon 4s ease-in-out infinite alternate;
-}
-@keyframes casa-v3-icon {
-    from { filter: drop-shadow(0 0 2px #b779ff) drop-shadow(0 0 3px #a855f7); }
-    to { filter: drop-shadow(0 0 2px #75e9ff) drop-shadow(0 0 4px #38d9ff); }
+    box-shadow: 0 0 5px #a855f799; border-radius: 5px;
 }
 @media (prefers-reduced-motion: reduce) {
     body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] [class*="header_"]::after,
@@ -189,22 +173,16 @@ body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/156096
     background-size: 139px 157px, 211px 191px;
     background-position: 0 0, 50px 90px;
     opacity: .12;
-    animation: casa-v4-particles 32s linear infinite;
+    
 }
-@keyframes casa-v4-particles {
-    to { background-position: 139px -157px, -161px -101px; }
-}
-/* More visible mist and a soft moving light sweep across the banner. */
+/* Static mist; only opacity of the small banner overlay animates. */
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] [class*="header_"]::after {
     background: radial-gradient(ellipse at 12% 83%, #b46dff55, transparent 53%),
                 radial-gradient(ellipse at 86% 60%, #5ce4ff45, transparent 52%),
                 linear-gradient(115deg, transparent 35%, #e7f5ff35 49%, transparent 63%);
     background-size: 170% 125%, 150% 130%, 280% 100%;
-    animation: casa-v4-banner 10s ease-in-out infinite alternate;
-}
-@keyframes casa-v4-banner {
-    0% { background-position: 0% 100%, 100% 20%, 100% 50%; opacity: .32; }
-    100% { background-position: 100% 55%, 0% 80%, 0% 50%; opacity: .68; }
+    box-shadow: inset 0 0 0 2px #38d9ff, inset 0 0 8px #38d9ff88;
+    animation: casa-optimized-glow 6s ease-in-out infinite alternate;
 }
 /* Member list: leave role/status colours intact. */
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="membersWrap_"],
@@ -224,15 +202,11 @@ body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/156096
 /* Speaking ring only where Discord marks an avatar as speaking. */
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="sidebarList_"] :is([class*="avatarSpeaking_"], [class*="-avatarSpeaking"]),
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="chatContent_"] :is([class*="avatarSpeaking_"], [class*="-avatarSpeaking"]) {
-    animation: casa-v4-speaking 1.8s ease-in-out infinite alternate;
-}
-@keyframes casa-v4-speaking {
-    from { box-shadow: 0 0 0 2px #64eea0, 0 0 4px #a855f7; }
-    to { box-shadow: 0 0 0 2px #64eea0, 0 0 10px #38d9ffaa; }
+    box-shadow: 0 0 0 2px #64eea0, 0 0 4px #38d9ff;
 }
 /* Voice controls: hover only; never change mute/deafen state or icons. */
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="panels_"] button:is([aria-label*="Mute" i], [aria-label*="Unmute" i], [aria-label*="Deafen" i], [aria-label*="Undeafen" i]) {
-    transition: box-shadow .2s ease, background-color .2s ease;
+    transition: background-color .15s ease;
     border-radius: 7px;
 }
 body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/1560964080108445849/"]) [class*="panels_"] button:is([aria-label*="Mute" i], [aria-label*="Unmute" i], [aria-label*="Deafen" i], [aria-label*="Undeafen" i]):hover {
@@ -296,3 +270,9 @@ body:has([data-window-chrome="true"] [class*="guildIcon_"][style*="/icons/156096
     text-shadow: 0 0 3px rgba(47, 143, 203, 0.45), 0 0 8px rgba(20, 80, 150, 0.25) !important;
 }
 
+
+/* V4.2: one small opacity-only animation; no moving full-chat layers. */
+@keyframes casa-optimized-glow {
+    from { opacity: .20; }
+    to { opacity: .70; }
+}
